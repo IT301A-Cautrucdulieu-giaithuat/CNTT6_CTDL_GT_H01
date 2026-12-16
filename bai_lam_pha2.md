@@ -1,9 +1,9 @@
 # BÀI LÀM PHA 2 – HACKATHON 01
 
 - **Mã đề:** 07
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
+- **Họ tên:Vũ Đình Anh Tuấn**
+- **Lớp:CNTT6**
+- **Link repository:https://github.com/IT301A-Cautrucdulieu-giaithuat/CNTT6_CTDL_GT_H01**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
